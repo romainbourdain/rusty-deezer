@@ -19,5 +19,5 @@ cargo fmt --all && cargo clippy --workspace --all-targets -- -D warnings && carg
   - `deezer-probe` for the browser and the page, run by hand.
 - Playback goes through the Deezer player in the page (ADR 0002): add player commands, never stream URLs or decryption.
 - Session cookies and tokens stay in the page or in memory, and never appear in logs, errors or fixtures.
-- The project is MIT. Read GPL projects (Sonora, deemix) for understanding only and write our own code.
+- The project is MIT. Read GPL projects (Sonora, deemix) for understanding only and write our own code. `docs/research/` holds what we learned from them.
 - Tasks live in GitHub Issues (`gh issue list`). One issue is one vertical slice that ends in something a listener can see or run.
