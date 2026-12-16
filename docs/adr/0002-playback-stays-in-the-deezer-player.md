@@ -1,0 +1,3 @@
+# Playback stays in the Deezer web player
+
+Audio is played by the deezer.com player inside the parked page, and the app only sends it commands (play, pause, next, queue). The app never fetches, decrypts or stores audio streams. Every Rust Deezer client found in December 2026 (Sonora, deezer-tui, dust) decrypts streams to play them natively, and Deezer has had such tools removed from GitHub with DMCA notices (2017, 2018, 2021). Leaving playback to Deezer's own player keeps this project out of that, at the cost of depending on the player's internals and having no native audio pipeline (no custom EQ or visualizer for now).

@@ -1,0 +1,26 @@
+{
+  "error": [],
+  "results": {
+    "TRACK": {
+      "data": [
+        {
+          "SNG_ID": "67238732",
+          "SNG_TITLE": "Instant Crush",
+          "ART_NAME": "Daft Punk",
+          "ALB_TITLE": "Random Access Memories",
+          "DURATION": "337",
+          "ISRC": "USQX91300105"
+        },
+        {
+          "SNG_ID": "136889400",
+          "SNG_TITLE": "Starboy",
+          "ART_NAME": "The Weeknd",
+          "ALB_TITLE": "Starboy",
+          "DURATION": "230",
+          "ISRC": "USUG11600976"
+        }
+      ],
+      "total": 300
+    }
+  }
+}

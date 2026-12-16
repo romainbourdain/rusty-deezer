@@ -1,0 +1,10 @@
+{
+  "error": [],
+  "results": {
+    "USER": {
+      "USER_ID": "123456789",
+      "BLOG_NAME": "Fixture Listener"
+    },
+    "checkForm": "fixture-signed-in-token"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "error": [],
+  "results": {
+    "USER": {
+      "USER_ID": 0,
+      "BLOG_NAME": ""
+    },
+    "checkForm": "fixture-anonymous-token"
+  }
+}
